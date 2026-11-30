@@ -16,7 +16,7 @@ ExploreNepal/
 
 ## Run locally
 ```bash
-cd 4_Implementation
+cd Implementation
 python -m venv venv
 source venv/bin/activate        # Windows: venv\Scripts\activate
 pip install -r requirements.txt
@@ -34,7 +34,7 @@ git init
 git add .
 git commit -m "Initial project structure"
 git branch -M main
-git remote add origin https://github.com/<user>/Explore-Nepal-Website.git
+git remote add origin https://github.com/amit7kushwaha/Exploring-Nepal.git
 git push -u origin main
 ```
 Each member works on a feature branch (e.g. `sujina-itineraries`) and opens a Pull Request.
