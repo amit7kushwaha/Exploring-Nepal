@@ -1,0 +1,2 @@
+{% extends "base.html" %}{% block content %}<h1>Itineraries</h1>
+{% for i in itineraries %}<div class="card"><h3>{{ i.title }} ({{ i.days }} days)</h3><small>{{ i.destination.name }}</small><pre>{{ i.plan }}</pre></div>{% empty %}<p>None yet.</p>{% endfor %}{% endblock %}

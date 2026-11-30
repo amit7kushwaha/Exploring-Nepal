@@ -1,0 +1,6 @@
+{% extends "base.html" %}{% block content %}
+<div class="hero"><h1>Discover Nepal</h1>
+<form class="inline" action="{% url 'destination_list' %}"><input name="q" placeholder="Search destinations…"> <button class="btn">Search</button></form></div>
+<h2>Featured destinations</h2><div class="grid">
+{% for d in featured %}<div class="card"><h3>{{ d.name }}</h3><p>{{ d.summary }}</p><a class="btn" href="{% url 'destination_detail' d.pk %}">View</a></div>
+{% empty %}<p>No destinations yet. Run <code>python manage.py seed_demo</code> or add some in /admin.</p>{% endfor %}</div>{% endblock %}
