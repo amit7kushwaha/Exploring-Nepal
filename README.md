@@ -5,12 +5,12 @@ Folder layout follows the **Planning → Analysis → Design → Implementation*
 ```
 ExploreNepal/
 <<<<<<< HEAD
-├── 1_Planning/            System Request, Feasibility, Staffing Plan (RACI), Project Standards, Risk Assessment
-├── 2_Analysis/            SRS, Use Case Model, Context Model, RTM
-├── 3_Design/              Architecture, Database (ER), UI Wireframes
-├── 4_Implementation/      Working Django project  (run it from here)
-├── 5_Testing/             Test plan + test cases TC-01..TC-10
-├── 6_Final_Documentation/ Report, presentation, repo freeze checklist
+├── Planning/            System Request, Feasibility, Staffing Plan (RACI), Project Standards, Risk Assessment
+├── Analysis/            SRS, Use Case Model, Context Model, RTM
+├── Design/              Architecture, Database (ER), UI Wireframes
+├── Implementation/      Working Django project  (run it from here)
+├── Testing/             Test plan + test cases TC-01..TC-10
+├── Final_Documentation/ Report, presentation, repo freeze checklist
 =======
 ├── Planning/            System Request, Feasibility, Staffing Plan (RACI), Project Standards, Risk Assessment
 ├── Analysis/            SRS, Use Case Model, Context Model, RTM
@@ -26,7 +26,7 @@ ExploreNepal/
 ## Run locally
 ```bash
 <<<<<<< HEAD
-cd 4_Implementation
+cd Implementation
 =======
 cd Implementation
 >>>>>>> cd3fdd573df66ea204589529f5e97f551b89297b
