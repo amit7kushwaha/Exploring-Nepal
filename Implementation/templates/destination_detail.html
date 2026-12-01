@@ -1,0 +1,6 @@
+{% extends "base.html" %}{% block title %}{{ d.name }}{% endblock %}{% block content %}
+<h1>{{ d.name }}</h1><p><b>{{ d.region }}</b> · {{ d.activity }} · Best season: {{ d.best_season }}</p><p>{{ d.description }}</p>
+<h2>Itineraries</h2>{% for i in itineraries %}<div class="card"><h3>{{ i.title }} ({{ i.days }} days)</h3><pre>{{ i.plan }}</pre></div>{% empty %}<p>None yet.</p>{% endfor %}
+<h2>Travel information</h2><h3>Transportation</h3><ul>{% for t in transport %}<li>{{ t.mode }} – {{ t.schedule }} – {% if t.available %}available{% else %}not available{% endif %}</li>{% empty %}<li>No data</li>{% endfor %}</ul>
+<h3>Hotels & accommodation</h3><ul>{% for h in hotels %}<li><b>{{ h.name }}</b> ({{ h.price_range }}) – {% if h.rooms_available %}rooms available{% else %}full{% endif %}. {{ h.details }}</li>{% empty %}<li>No data</li>{% endfor %}</ul>
+<a class="btn" href="{% url 'inquiry_new' %}?destination={{ d.pk }}">Send inquiry</a>{% endblock %}
