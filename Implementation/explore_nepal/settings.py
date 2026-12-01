@@ -16,12 +16,11 @@ MIDDLEWARE = [
     "django.middleware.csrf.CsrfViewMiddleware",
     "django.contrib.auth.middleware.AuthenticationMiddleware",
 <<<<<<< HEAD
-    "accounts.middleware.LoginRequiredMiddleware",
-=======
->>>>>>> cd3fdd573df66ea204589529f5e97f551b89297b
+   "accounts.middleware.LoginRequiredMiddleware",
     "django.contrib.messages.middleware.MessageMiddleware",
     "django.middleware.clickjacking.XFrameOptionsMiddleware",
 ]
+
 ROOT_URLCONF = "explore_nepal.urls"
 TEMPLATES = [{
     "BACKEND": "django.template.backends.django.DjangoTemplates",
