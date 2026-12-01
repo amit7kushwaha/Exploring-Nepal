@@ -7,11 +7,7 @@ ALLOWED_HOSTS = ["*"] if DEBUG else os.environ.get("ALLOWED_HOSTS", "").split(",
 INSTALLED_APPS = [
     "django.contrib.admin", "django.contrib.auth", "django.contrib.contenttypes",
     "django.contrib.sessions", "django.contrib.messages", "django.contrib.staticfiles",
-<<<<<<< HEAD
-    "destinations", "inquiries", "accounts",
-=======
-    "destinations", "inquiries",
->>>>>>> cd3fdd573df66ea204589529f5e97f551b89297b
+"destinations", "inquiries", "accounts",
 ]
 MIDDLEWARE = [
     "django.middleware.security.SecurityMiddleware",
