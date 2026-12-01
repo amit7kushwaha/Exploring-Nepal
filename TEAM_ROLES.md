@@ -4,12 +4,12 @@ Roles are taken from the Group C report. Paths are relative to the repo root.
 
 | Member | Role | Files / folders to add |
 |---|---|---|
-| **Tamang Sujina** (2401537) | Backend API & Itineraries module | `4_Implementation/destinations/` (Itinerary model, views, admin), `4_Implementation/explore_nepal/settings.py` + `urls.py`, `3_Design/Architecture/` (with Kalpana, Pabitra), branch `sujina-itineraries`, `sujina-transportation-accommodations` |
-| **Bogati Mamata** | Frontend UI, Docs & Testing | `4_Implementation/templates/` + `static/` (home, list, detail, inquiry form), `2_Analysis/SRS/`, `2_Analysis/RTM/`, `5_Testing/Test_Cases.md`, `6_Final_Documentation/` (report, presentation) |
-| **Bhusal Kalpana** | UI Design & Inquiry module | `3_Design/UI_Wireframes/`, `3_Design/Architecture/`, `4_Implementation/inquiries/forms.py` + inquiry templates, `2_Analysis/Use_Case_Model/` |
-| **Bhatta Pabitra** | Database schema, Testing & Inquiry management | `3_Design/Database/ER_Schema.md`, `4_Implementation/inquiries/models.py` + `admin.py` (status workflow), `5_Testing/` (all), `2_Analysis/RTM/`, `1_Planning/Risk_Assessment/` |
-| **Mahato Amit Kumar** | Backend integration, Search & CMS | `4_Implementation/destinations/views.py` (search/filter), `4_Implementation/accounts/` (admin auth), Django admin CMS config, `.gitignore`, `requirements.txt`, `README.md`, repo maintenance, `2_Analysis/Context_Model/` |
-| **All members** | Planning & final docs | `1_Planning/` (System Request, Feasibility, Staffing Plan/RACI, Project Standards), `6_Final_Documentation/` (final report, repo freeze) |
+| **Tamang Sujina** (2401537) | Backend API & Itineraries module | `Implementation/destinations/` (Itinerary model, views, admin), `Implementation/explore_nepal/settings.py` + `urls.py`, `Design/Architecture/` (with Kalpana, Pabitra), branch `sujina-itineraries`, `sujina-transportation-accommodations` |
+| **Bogati Mamata** | Frontend UI, Docs & Testing | `Implementation/templates/` + `static/` (home, list, detail, inquiry form), `Analysis/SRS/`, `Analysis/RTM/`, `Testing/Test_Cases.md`, `Final_Documentation/` (report, presentation) |
+| **Bhusal Kalpana** | UI Design & Inquiry module | `Design/UI_Wireframes/`, `Design/Architecture/`, `Implementation/inquiries/forms.py` + inquiry templates, `Analysis/Use_Case_Model/` |
+| **Bhatta Pabitra** | Database schema, Testing & Inquiry management | `Design/Database/ER_Schema.md`, `Implementation/inquiries/models.py` + `admin.py` (status workflow), `Testing/` (all), `Analysis/RTM/`, `Planning/Risk_Assessment/` |
+| **Mahato Amit Kumar** | Backend integration, Search & CMS | `Implementation/destinations/views.py` (search/filter), `Implementation/accounts/` (admin auth), Django admin CMS config, `.gitignore`, `requirements.txt`, `README.md`, repo maintenance, `Analysis/Context_Model/` |
+| **All members** | Planning & final docs | `Planning/` (System Request, Feasibility, Staffing Plan/RACI, Project Standards), `Final_Documentation/` (final report, repo freeze) |
 
 ## Deliverables per phase (from the project schedule)
 1. Planning & Charter – Project Charter, Scope, RACI → all members
