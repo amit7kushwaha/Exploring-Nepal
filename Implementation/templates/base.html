@@ -3,7 +3,11 @@
 <title>{% block title %}Explore Nepal{% endblock %}</title>
 <link rel="stylesheet" href="{% static 'css/style.css' %}"></head><body>
 <nav><a href="{% url 'home' %}">Explore Nepal</a><a href="{% url 'destination_list' %}">Destinations</a>
+<<<<<<< HEAD
 <a href="{% url 'itinerary_list' %}">Itineraries</a><a href="{% url 'inquiry_new' %}">Contact / Inquiry</a>
 {% if user.is_authenticated %}<form method="post" action="{% url 'logout' %}" style="display:inline">{% csrf_token %}<button type="submit">Logout ({{ user.username }})</button></form>{% endif %}</nav>
+=======
+<a href="{% url 'itinerary_list' %}">Itineraries</a><a href="{% url 'inquiry_new' %}">Contact / Inquiry</a></nav>
+>>>>>>> cd3fdd573df66ea204589529f5e97f551b89297b
 <main>{% block content %}{% endblock %}</main>
 <footer>Explore Nepal – Group C · Inquiries are requests for follow-up, not confirmed bookings.</footer></body></html>

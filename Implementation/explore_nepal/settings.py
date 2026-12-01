@@ -7,7 +7,11 @@ ALLOWED_HOSTS = ["*"] if DEBUG else os.environ.get("ALLOWED_HOSTS", "").split(",
 INSTALLED_APPS = [
     "django.contrib.admin", "django.contrib.auth", "django.contrib.contenttypes",
     "django.contrib.sessions", "django.contrib.messages", "django.contrib.staticfiles",
+<<<<<<< HEAD
     "destinations", "inquiries", "accounts",
+=======
+    "destinations", "inquiries",
+>>>>>>> cd3fdd573df66ea204589529f5e97f551b89297b
 ]
 MIDDLEWARE = [
     "django.middleware.security.SecurityMiddleware",
@@ -15,7 +19,10 @@ MIDDLEWARE = [
     "django.middleware.common.CommonMiddleware",
     "django.middleware.csrf.CsrfViewMiddleware",
     "django.contrib.auth.middleware.AuthenticationMiddleware",
+<<<<<<< HEAD
     "accounts.middleware.LoginRequiredMiddleware",
+=======
+>>>>>>> cd3fdd573df66ea204589529f5e97f551b89297b
     "django.contrib.messages.middleware.MessageMiddleware",
     "django.middleware.clickjacking.XFrameOptionsMiddleware",
 ]
@@ -37,7 +44,10 @@ STATIC_URL = "static/"
 STATICFILES_DIRS = [BASE_DIR / "static"]
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 EMAIL_BACKEND = "django.core.mail.backends.console.EmailBackend"
+<<<<<<< HEAD
 
 LOGIN_URL = "login"
 LOGIN_REDIRECT_URL = "/"
 LOGOUT_REDIRECT_URL = "login"
+=======
+>>>>>>> cd3fdd573df66ea204589529f5e97f551b89297b
