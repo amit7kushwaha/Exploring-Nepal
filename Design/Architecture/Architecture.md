@@ -1,4 +1,4 @@
-                                                                                                                                                       # Three-Tier Architecture
+ # Three-Tier Architecture
 ```mermaid
 flowchart TB
  U[Tourist] -->|HTTP| P[Presentation: Home, Search, Details, Travel Info, Inquiry Form]
